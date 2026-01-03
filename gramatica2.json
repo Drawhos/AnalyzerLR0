@@ -1,0 +1,31 @@
+{
+    "terminales": ["+", "*", "id", "(", ")"],
+    "noTerminales": ["E", "T", "F"],
+    "inicial": "E",
+    "producciones": [
+        {
+            "simbolo": "E",
+            "produce": "E+T"
+        },
+        {
+            "simbolo": "E",
+            "produce": "T"
+        },
+        {
+            "simbolo": "T",
+            "produce": "T*F"
+        },
+        {
+            "simbolo": "T",
+            "produce": "F"
+        },
+        {
+            "simbolo": "F",
+            "produce": "id"
+        },
+        {
+            "simbolo": "F",
+            "produce": "(E)"
+        }
+    ]
+}

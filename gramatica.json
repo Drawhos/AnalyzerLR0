@@ -1,0 +1,23 @@
+{
+    "terminales": ["a", "b", "x", "y"],
+    "noTerminales": ["A", "B"],
+    "inicial": "A",
+    "producciones": [
+        {
+            "simbolo": "A",
+            "produce": "aA"
+        },
+        {
+            "simbolo": "A",
+            "produce": "x"
+        },
+        {
+            "simbolo": "B",
+            "produce": "bB"
+        },
+        {
+            "simbolo": "B",
+            "produce": "y"
+        }
+    ]
+}
